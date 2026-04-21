@@ -1,0 +1,11 @@
+{
+  "name": "smart-teacher-ai",
+  "version": "1.0.0",
+  "description": "Subject-based AI Teacher Assistant website with voice input/output.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "license": "MIT"
+}
